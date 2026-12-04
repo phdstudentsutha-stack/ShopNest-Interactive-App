@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopNest — Shop Smart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#">Shop<span>Nest</span></a>
+    <input
+      type="search"
+      id="search-input"
+      class="search-input"
+      placeholder="Search products..."
+      aria-label="Search products by name"
+      autocomplete="off">
+    <button id="cart-toggle" class="cart-toggle" aria-label="Open cart">
+      🛒 Cart <span id="cart-count" class="cart-count">0</span>
+    </button>
+  </header>
+
+  <main class="container">
+    <nav id="category-filters" class="filters" aria-label="Product categories"></nav>
+    <p id="results-info" class="results-info" aria-live="polite"></p>
+
+    <p id="status-message" class="status-message" hidden></p>
+    <section id="product-grid" class="product-grid" aria-label="Products"></section>
+    <p id="no-results" class="no-results" hidden>No products found</p>
+  </main>
+
+  <div id="overlay" class="overlay" hidden></div>
+  <aside id="cart-panel" class="cart-panel" aria-label="Shopping cart" aria-hidden="true">
+    <div class="cart-header">
+      <h2>Your Cart</h2>
+      <button id="cart-close" class="icon-btn" aria-label="Close cart">✕</button>
+    </div>
+    <ul id="cart-items" class="cart-items"></ul>
+    <p id="cart-empty" class="cart-empty">Your cart is empty.</p>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Total</span>
+        <strong id="cart-total">₹0</strong>
+      </div>
+      <button id="clear-cart" class="btn btn-secondary">Clear Cart</button>
+    </div>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>

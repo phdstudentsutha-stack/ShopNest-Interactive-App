@@ -1,0 +1,16 @@
+[
+  { "id": 1, "name": "Wireless Bluetooth Headphones", "category": "Electronics", "price": 2499, "originalPrice": 3999, "rating": 4.5, "imageUrl": "https://picsum.photos/seed/shopnest-headphones/400/300" },
+  { "id": 2, "name": "Smart Fitness Watch", "category": "Electronics", "price": 3299, "originalPrice": 4999, "rating": 4.3, "imageUrl": "https://picsum.photos/seed/shopnest-watch/400/300" },
+  { "id": 3, "name": "Portable Power Bank 20000mAh", "category": "Electronics", "price": 1499, "originalPrice": 1999, "rating": 4.4, "imageUrl": "https://picsum.photos/seed/shopnest-powerbank/400/300" },
+  { "id": 4, "name": "Mechanical Gaming Keyboard", "category": "Electronics", "price": 2899, "originalPrice": 3499, "rating": 4.6, "imageUrl": "https://picsum.photos/seed/shopnest-keyboard/400/300" },
+  { "id": 5, "name": "Classic Cotton T-Shirt", "category": "Clothing", "price": 499, "originalPrice": 799, "rating": 4.1, "imageUrl": "https://picsum.photos/seed/shopnest-tshirt/400/300" },
+  { "id": 6, "name": "Slim Fit Denim Jeans", "category": "Clothing", "price": 1299, "originalPrice": 1999, "rating": 4.2, "imageUrl": "https://picsum.photos/seed/shopnest-jeans/400/300" },
+  { "id": 7, "name": "Hooded Winter Jacket", "category": "Clothing", "price": 2199, "originalPrice": 3299, "rating": 4.7, "imageUrl": "https://picsum.photos/seed/shopnest-jacket/400/300" },
+  { "id": 8, "name": "Running Shoes", "category": "Footwear", "price": 1999, "originalPrice": 2999, "rating": 4.5, "imageUrl": "https://picsum.photos/seed/shopnest-runningshoes/400/300" },
+  { "id": 9, "name": "Leather Formal Shoes", "category": "Footwear", "price": 2599, "originalPrice": 3599, "rating": 4.0, "imageUrl": "https://picsum.photos/seed/shopnest-formalshoes/400/300" },
+  { "id": 10, "name": "Comfort Flip Flops", "category": "Footwear", "price": 349, "originalPrice": 599, "rating": 3.9, "imageUrl": "https://picsum.photos/seed/shopnest-flipflops/400/300" },
+  { "id": 11, "name": "JavaScript: The Complete Guide", "category": "Books", "price": 649, "originalPrice": 899, "rating": 4.8, "imageUrl": "https://picsum.photos/seed/shopnest-jsbook/400/300" },
+  { "id": 12, "name": "Atomic Habits", "category": "Books", "price": 399, "originalPrice": 699, "rating": 4.9, "imageUrl": "https://picsum.photos/seed/shopnest-habits/400/300" },
+  { "id": 13, "name": "Clean Code", "category": "Books", "price": 549, "originalPrice": 799, "rating": 4.6, "imageUrl": "https://picsum.photos/seed/shopnest-cleancode/400/300" },
+  { "id": 14, "name": "Wireless Optical Mouse", "category": "Electronics", "price": 599, "originalPrice": 899, "rating": 4.2, "imageUrl": "https://picsum.photos/seed/shopnest-mouse/400/300" }
+]
